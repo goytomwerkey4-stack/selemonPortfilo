@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Portfolio of Selemon Chale, 3rd-year Information Systems student building relational database systems, responsive web/PWA apps, and software projects."
+  />
+  <meta name="theme-color" content="#050b14" />
+  <meta property="og:title" content="Selemon Chale | Information Systems &amp; Software Developer Portfolio" />
+  <meta
+    property="og:description"
+    content="Practical software applications, 3NF database systems, web utilities, and project walkthroughs."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="selemonprofile.jpg" />
+  <title>Selemon Chale | Information Systems &amp; Software Developer Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Selemon Chale",
+      "jobTitle": "3rd-Year Information Systems Student",
+     
+      "sameAs": [
+        
+        "https://t.me/+25199384533555",
+        "https://wa.me/25199384533555"
+      ]
+    }
+  </script>
+</head>
+<body class="light-mode light">
+
+  <a class="skip-link" href="#mainContent">Skip to main content</a>
+  <div id="scrollProgress" class="scroll-progress" aria-hidden="true"></div>
+  <div class="ambient-glow" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a href="#top" class="brand-logo">
+        <span>selemon</span><span class="brand-accent">.dev</span>
+      </a>
+
+      <button
+        id="menuToggle"
+        class="menu-toggle"
+        type="button"
+        aria-label="Toggle Navigation"
+        aria-controls="primaryNav"
+        aria-expanded="false"
+      >
+        ☰
+      </button>
+
+      <nav id="primaryNav" class="nav-links" aria-label="Primary Navigation">
+        <a href="#about" aria-current="page">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#resume">CV / Summary</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="shareBtn" class="control-btn" type="button" title="Share Portfolio">Share</button>
+        <button id="themeToggle" class="control-btn" type="button" title="Switch Theme" aria-pressed="false">Light</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="mainContent" tabindex="-1">
+    <!-- Hero & About -->
+    <section class="hero" id="about">
+      <div class="container hero-center">
+        <div class="avatar-ring">
+          <div class="avatar-core">
+            <img
+  id="profilePhoto"
+  src="selemonprofile.jpg"
+  alt=""
+  class="profile-photo"
+  width="160"
+  height="160"
+  decoding="async"
+  onerror="this.style.display='none'"
+/>
+
+            <span id="avatarFallback" class="avatar-fallback" aria-hidden="true">S</span>
+          </div>
+        </div>
+
+       
+
+        <div class="status-chip">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span></span>
+        </div>
+
+        <h1 class="hero-title">Hi, I'm Selemon Chale</h1>
+
+        <div class="role-line" aria-live="polite">
+          <span id="typedRole" class="typed-role">3rd-Year Information Systems Student</span>
+          <span class="cursor" aria-hidden="true">|</span>
+        </div>
+
+        <p class="hero-bio">
+          I am a 3rd-year Information Systems student building practical software applications,
+          relational database systems, web/PWA tools, and interactive projects with clean
+          problem-solving and structured system design.
+        </p>
+
+        <div class="social-row" aria-label="Social &amp; Quick Links">
+
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+              <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+            </svg>
+          </a>
+          <a href="https://t.me/+25199384533555" target="_blank" rel="noopener noreferrer" class="social-circle" title="Telegram (099384533555)" aria-label="Telegram">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+              <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+            </svg>
+          </a>
+          <a href="https://wa.me/25199384533555" target="_blank" rel="noopener noreferrer" class="social-circle" title="WhatsApp (099384533555)" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+              <path d="M20.52 3.48A11.82 11.82 0 0 0 12.04 0C5.46 0 .1 5.36.1 11.94c0 2.1.55 4.15 1.6 5.96L0 24l6.28-1.65a11.9 11.9 0 0 0 5.76 1.47h.01c6.58 0 11.94-5.36 11.94-11.94 0-3.19-1.24-6.19-3.23-8.4zM12.05 21.8h-.01a9.9 9.9 0 0 1-5.05-1.38l-.36-.21-3.73.98 1-3.64-.24-.37a9.87 9.87 0 0 1-1.52-5.23c0-5.46 4.44-9.9 9.91-9.9 2.65 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.45 9.88-9.91 9.88zm5.43-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.05 1.02-1.05 2.5s1.07 2.9 1.22 3.1c.15.2 2.11 3.22 5.11 4.52.71.31 1.27.49 1.7.63.72.23 1.37.2 1.89.12.58-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"/>
+            </svg>
+          </a>
+          <a href="#contact" class="social-circle" title="Contact" aria-label="Jump to Contact">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+          </a>
+        </div>
+
+        <div class="hero-cta-group">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#contact" class="btn btn-ghost">Contact Me</a>
+          <button id="copyIntroBtn" type="button" class="btn btn-ghost">Copy Intro</button>
+        </div>
+
+        <div class="metrics-strip">
+          <div class="metric-item">
+            <strong>3rd Year</strong>
+            <span>Information Systems</span>
+          </div>
+          <div class="metric-item">
+            <strong id="projectCountMetric">6</strong>
+            <span>Featured Projects</span>
+          </div>
+          <div class="metric-item">
+            <strong>Web &amp; DB</strong>
+            <span>Systems &amp; Applications</span>
+          </div>
+          <div class="metric-item">
+            <strong>3 Channels</strong>
+            <span>Telegram • WhatsApp • YouTube</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Background -->
+    <section id="education" class="section section-alt">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-kicker">ACADEMIC PROFILE</span>
+          <h2>Education &amp; Focus Areas</h2>
+          <p>Developing analytical, database, and software implementation skills as a 3rd-year Information Systems student.</p>
+        </div>
+
+        <div class="timeline-grid">
+          <article class="timeline-card">
+            <span class="timeline-badge">3rd Year • Current</span>
+            <h3>B.Sc. in Information Systems</h3>
+            <p class="timeline-place">Information Systems Track</p>
+            <p>
+              Focused on systems analysis and design, database management, structured data modeling,
+              and building practical information systems for real-world workflows.
+            </p>
+          </article>
+
+          <article class="timeline-card">
+            <span class="timeline-badge">Web &amp; Interactive Apps</span>
+            <h3>Responsive Web &amp; Utility Applications</h3>
+            <p class="timeline-place">HTML • CSS • JavaScript • PWA</p>
+            <p>
+              Building clean, mobile-friendly web interfaces, interactive tools, and structured
+              front-end components with theme switching, search, and modal previews.
+            </p>
+          </article>
+
+          <article class="timeline-card">
+            <span class="timeline-badge">Video &amp; Demos</span>
+            <h3>Project Demonstrations — YouTube</h3>
+            <p class="timeline-place"></p>
+            <p>
+              Published software walkthroughs and live system demos from Selemon Chale's projects.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-kicker">TECHNICAL CAPABILITIES</span>
+          <h2>Skills &amp; Tools</h2>
+          <p>Core technologies and areas I use to build and document information systems and web apps.</p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card">
+            <div class="skill-header">
+              <h4>Web Development</h4>
+              <span class="skill-tag">HTML • CSS • JS</span>
+            </div>
+            <p>Crafting responsive layouts, interactive filters, modals, and clean user interfaces across desktop and mobile screens.</p>
+            <div class="meter" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" aria-label="Web Development proficiency"><span data-width="90%" style="width: 90%;"></span></div>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-header">
+              <h4>Database &amp; IS Design</h4>
+              <span class="skill-tag">SQL • 3NF • ERD</span>
+            </div>
+            <p>Designing normalized tables, writing queries, structuring entities and relationships, and organizing business workflows.</p>
+            <div class="meter" role="progressbar" aria-valuenow="86" aria-valuemin="0" aria-valuemax="100" aria-label="Database and IS Design proficiency"><span data-width="86%" style="width: 86%;"></span></div>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-header">
+              <h4>Problem Solving &amp; Docs</h4>
+              <span class="skill-tag">Analysis • Demos</span>
+            </div>
+            <p>Translating operational requirements into clear software features, step-by-step guides, and project demonstrations.</p>
+            <div class="meter" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100" aria-label="Problem Solving and Documentation proficiency"><span data-width="88%" style="width: 88%;"></span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-heading-row">
+          <div>
+            <span class="section-kicker">PORTFOLIO SHOWCASE</span>
+            <h2>Projects</h2>
+            <p>Filter by category, search keywords, or click Full Details for a complete overview.</p>
+          </div>
+
+          <div class="search-wrap">
+            <input
+              id="projectSearch"
+              type="search"
+              class="search-box"
+              placeholder="Search projects, SQL, 3NF, demos..."
+              aria-label="Search projects"
+            />
+            <button id="clearSearchBtn" type="button" class="clear-search-btn" hidden aria-label="Clear search">✕</button>
+          </div>
+        </div>
+
+        <div class="filter-tabs" role="tablist" aria-label="Project Categories">
+          <button class="filter-tab active" role="tab" aria-selected="true" data-filter="all" type="button">All Projects (6)</button>
+          <button class="filter-tab" role="tab" aria-selected="false" data-filter="systems" type="button">Information Systems &amp; DB (3)</button>
+          <button class="filter-tab" role="tab" aria-selected="false" data-filter="web" type="button">Web &amp; Interactive Apps (3)</button>
+        </div>
+
+        <div id="projectsGrid" class="projects-grid">
+          <article class="project-card" data-category="systems" data-project="clinic-inventory">
+            <div class="card-top-row">
+              <span class="badge-pill badge-sys">System &amp; Database</span>
+              <span class="card-status">3NF • SQL</span>
+            </div>
+            <h4></h4>
+            <p>Structured database and information system design for managing patients, prescriptions, stock levels, and expiry tracking.</p>
+            <div class="role-note"><strong>Role:</strong> IS &amp; DB Designer • <strong>Focus:</strong> Normalized tables, stock integrity, and reporting queries.</div>
+            <div class="tech-pills">
+              <span>Database Design</span>
+              <span>3NF</span>
+              <span>SQL</span>
+            </div>
+            <div class="card-actions">
+              <button type="button" class="btn-card" data-open-modal="clinic-inventory">Full Details</button>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="systems" data-project="market-is">
+            <div class="card-top-row">
+              <span class="badge-pill badge-market">Information System</span>
+              <span class="card-status">Data &amp; Workflows</span>
+            </div>
+            <h4>Local Market Information System</h4>
+            <p>System focused on organizing local market records, pricing, and structured information retrieval.</p>
+            <div class="role-note"><strong>Role:</strong> Developer • <strong>Focus:</strong> Clean record organization and accessible lookup workflows.</div>
+            <div class="tech-pills">
+              <span>Information Systems</span>
+              <span>Relational Data</span>
+              <span>UI</span>
+            </div>
+            <div class="card-actions">
+              <button type="button" class="btn-card" data-open-modal="market-is">Full Details</button>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="systems" data-project="student-portal">
+            <div class="card-top-row">
+              <span class="badge-pill badge-sys">Academic System</span>
+              <span class="card-status">Structured Records</span>
+            </div>
+            <h4>Academic &amp; Record Management Concept</h4>
+            <p>Structured entity and workflow model designed for tracking academic records, schedules, and administrative queries.</p>
+            <div class="role-note"><strong>Role:</strong> System Analyst &amp; Builder • <strong>Focus:</strong> Clear entities, constraints, and summary views.</div>
+            <div class="tech-pills">
+              <span>ERD</span>
+              <span>SQL Views</span>
+              <span>Workflows</span>
+            </div>
+            <div class="card-actions">
+              <button type="button" class="btn-card" data-open-modal="student-portal">Full Details</button>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="web" data-project="calendar-app">
+            <div class="card-top-row">
+              <span class="badge-pill badge-app">Web / App</span>
+              <span class="card-status">Responsive UI</span>
+            </div>
+            <h4>Calendar &amp; Date Utility App</h4>
+            <p>Interactive date and calendar application built with responsive controls and clean visual hierarchy.</p>
+            <div class="role-note"><strong>Role:</strong> Front-End Developer • <strong>Focus:</strong> Fast date navigation and mobile-friendly layout.</div>
+            <div class="tech-pills">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
+            <div class="card-actions">
+              <button type="button" class="btn-card" data-open-modal="calendar-app">Full Details</button>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="web" data-project="calc-clock">
+            <div class="card-top-row">
+              <span class="badge-pill badge-app">Utility Tools</span>
+              <span class="card-status">Interactive</span>
+            </div>
+            <h4>Calculator &amp; Digital Clock Suite</h4>
+            <p>Everyday calculation and real-time clock utilities engineered for clarity and instant response.</p>
+            <div class="role-note"><strong>Role:</strong> Developer • <strong>Focus:</strong> Accurate logic and crisp display across screen sizes.</div>
+            <div class="tech-pills">
+              <span>JavaScript</span>
+              <span>DOM</span>
+              <span>Responsive CSS</span>
+            </div>
+            <div class="card-actions">
+              <button type="button" class="btn-card" data-open-modal="calc-clock">Full Details</button>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="web" data-project="youtube-demos">
+            <div class="card-top-row">
+              <span class="badge-pill badge-game">Video &amp; Guides</span>
+
+            </div>
+            <h4>Project Walkthroughs &amp; Demos</h4>
+            <p>Video demonstrations and tutorials published on the asefa YouTube channel.</p>
+            <div class="role-note"><strong>Role:</strong> Developer &amp; Presenter • <strong>Focus:</strong> Clear visual explanations of builds and workflows.</div>
+            <div class="tech-pills">
+              <span>YouTube</span>
+              <span>Demos</span>
+              <span>Tutorials</span>
+            </div>
+            <div class="card-actions">
+              <button type="button" class="btn-card" data-open-modal="youtube-demos">Full Details</button>
+
+            </div>
+          </article>
+        </div>
+
+        <div id="noResultsMsg" class="no-results" hidden>
+          <p>No matching project found.</p>
+          <button id="resetFiltersBtn" type="button" class="btn btn-ghost">Reset Filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CV / Resume Summary -->
+    <section id="resume" class="section">
+      <div class="container">
+        <div class="section-heading-row">
+          <div>
+            <span class="section-kicker">CV SUMMARY</span>
+            <h2>Profile &amp; Readiness Overview</h2>
+            <p>Quick summary of Selemon Chale's academic standing, channels, and portfolio readiness.</p>
+          </div>
+          <div class="contact-buttons">
+            <button id="printCvBtn" type="button" class="btn btn-primary">Print / Save PDF</button>
+            <button id="copyCvBtn" type="button" class="btn btn-ghost">Copy CV Text</button>
+          </div>
+        </div>
+
+        <div class="resume-grid">
+          <article class="resume-card">
+            <h3>Identity &amp; Education</h3>
+            <ul class="resume-list">
+              <li><strong>Name:</strong> Selemon Chale</li>
+              <li><strong>Level:</strong> 3rd-Year Information Systems Student</li>
+              <li><strong>Core Focus:</strong> Information Systems, Databases &amp; Web Apps</li>
+            </ul>
+          </article>
+
+          <article class="resume-card">
+            <h3>Channels &amp; Contact</h3>
+            <ul class="resume-list">
+              <li><strong>Telegram:</strong> 099384533555</li>
+              <li><strong>WhatsApp:</strong> 099384533555</li>
+              <li><strong>YouTube:</strong> selemon</li>
+            </ul>
+          </article>
+
+          <article class="resume-card">
+            <h3>Deployment Checklist</h3>
+            <ul class="resume-list">
+              <li><strong>Files:</strong> <code>index.html</code>, <code>style.css</code>, <code>script.js</code>, <code>selemonprofile.jpg</code></li>
+              <li><strong>Features:</strong> Theme toggle, search &amp; category filter, project modal, direct messaging</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-kicker">GET IN TOUCH</span>
+          <h2>Contact Selemon Chale</h2>
+          <p>Reach out directly via Telegram, WhatsApp, or YouTube, or prepare a message below.</p>
+        </div>
+
+        <div class="contact-layout">
+          <div class="contact-info-card">
+            <h3>Direct Channels</h3>
+            <p class="contact-muted">
+              Connect for collaboration, project inquiries, or demo updates.
+            </p>
+            <ul class="contact-details-list">
+              <li>
+                <span>Telegram</span>
+                <a href="https://t.me/+25199384533555" target="_blank" rel="noopener noreferrer">099384533555 ↗</a>
+              </li>
+              <li>
+                <span>WhatsApp</span>
+                <a href="https://wa.me/25199384533555" target="_blank" rel="noopener noreferrer">099384533555 (+251 993 845 33555) ↗</a>
+              </li>
+              <li>
+                <span>YouTube</span>
+
+              </li>
+            </ul>
+            <div class="contact-buttons">
+              <a href="https://t.me/+25199384533555" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Telegram (099384533555) ↗</a>
+              <a href="https://wa.me/25199384533555" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">WhatsApp (099384533555) ↗</a>
+
+            </div>
+          </div>
+
+          <form id="contactForm" class="contact-form-card">
+            <h3>Send a Message</h3>
+            <div class="form-row">
+              <label for="senderName">Your Name</label>
+              <input id="senderName" name="senderName" type="text" autocomplete="name" placeholder="Enter your name" required />
+            </div>
+            <div class="form-row">
+              <label for="senderContact">Your Phone, Telegram, or Email</label>
+              <input id="senderContact" name="senderContact" type="text" autocomplete="email" placeholder="09... or @username" required />
+            </div>
+            <div class="form-row">
+              <label for="senderMessage">Message</label>
+              <textarea id="senderMessage" name="senderMessage" rows="4" placeholder="Write your message..." required></textarea>
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">Copy &amp; Send via Telegram / WhatsApp</button>
+              <button type="reset" class="btn btn-ghost">Clear</button>
+            </div>
+            <p id="formFeedback" class="form-feedback" role="status" aria-live="polite" hidden></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span><strong>selemon.dev</strong> — Selemon Chale • 3rd-Year Information Systems Student</span>
+      <span>Telegram: 099384533555 • WhatsApp: 099384533555 • YouTube: selemon</span>
+    </div>
+  </footer>
+
+  <!-- Modal -->
+  <div id="detailModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-panel">
+      <div class="modal-top">
+        <span id="modalBadge" class="badge-pill badge-app">Project</span>
+        <button id="modalClose" type="button" class="modal-close" aria-label="Close modal">✕</button>
+      </div>
+      <h3 id="modalTitle">Project Name</h3>
+      <p id="modalSummary" class="modal-summary"></p>
+      <div class="modal-specs">
+        <div><strong>Category:</strong> <span id="modalGroup"></span></div>
+        <div><strong>Role &amp; Focus:</strong> <span id="modalRole"></span></div>
+        <div><strong>Tools &amp; Stack:</strong> <span id="modalTech"></span></div>
+        <div><strong>Highlights:</strong> <span id="modalHighlights"></span></div>
+      </div>
+      <div id="modalLinks" class="modal-footer-actions"></div>
+    </div>
+  </div>
+
+  <button id="backToTop" class="back-to-top" type="button" aria-label="Back to top" hidden>↑</button>
+  <div id="toastBar" class="toast-bar" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
